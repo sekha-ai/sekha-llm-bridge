@@ -399,7 +399,7 @@ jobs:
         uses: docker/setup-buildx-action@v3
 
       - name: Build multi-platform image (cache only)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: ./Dockerfile
@@ -410,7 +410,7 @@ jobs:
           platforms: linux/amd64,linux/arm64
 
       - name: Build single-platform for testing
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: ./Dockerfile
